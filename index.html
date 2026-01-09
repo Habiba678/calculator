@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="calculator">
+    <input id="display" readonly>
+
+    <div id="keys">
+        <button onclick="clearDisplay()">AC</button>
+        <button onclick="opendToDisplay('%')">%</button>
+        <button onclick="opendToDisplay('/')">÷</button>
+        <button class="operator-btn" onclick="opendToDisplay('*')">*</button>
+
+        <button onclick="opendToDisplay('7')">7</button>
+        <button onclick="opendToDisplay('8')">8</button>
+        <button onclick="opendToDisplay('9')">9</button>
+        <button class="operator-btn" onclick="opendToDisplay('-')">−</button>
+
+        <button onclick="opendToDisplay('4')">4</button>
+        <button onclick="opendToDisplay('5')">5</button>
+        <button onclick="opendToDisplay('6')">6</button>
+        <button class="operator-btn" onclick="opendToDisplay('+')">+</button>
+
+        <button onclick="opendToDisplay('1')">1</button>
+        <button onclick="opendToDisplay('2')">2</button>
+        <button onclick="opendToDisplay('3')">3</button>
+        <button class="operator-btn" onclick="calculate('/')">/</button>
+
+        <button onclick="opendToDisplay('0')">0</button>
+        <button onclick="opendToDisplay('.')">.</button>
+        <button onclick="opendToDisplay()">=</button>
+       
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
